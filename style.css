@@ -188,7 +188,7 @@ header {
 }
 
 .hero-img img {
-    width: 35vw;
+    width: 20vw;
     animation: float 4s ease-in-out infinite;
 }
 
